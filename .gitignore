@@ -1,0 +1,4 @@
+pid_de
+*.o
+*.log
+.DS_Store
